@@ -7,10 +7,10 @@ A dark theme with raspberry colors, ported from Geany's **Himbeere** color schem
 | Role | Color | Hex |
 |---|---|---|
 | Background (`base1`) | Dark charcoal | `#1a1c1e` |
-| Foreground (`base0`) | Light gray | `#cccccc` |
-| Raspberry (`berry`) | Keywords, types, functions, tags | `#e12d66` |
-| Electric Cyan (`cyan`) | Constructors, builtins, preprocessor, attributes, caret | `#25d0f0` |
-| Neon Lime (`lime`) | Strings, characters, values | `#65ff00` |
+| Foreground (`base0`) | Light gray (identifiers, functions, params, constants) | `#cccccc` |
+| Raspberry (`berry`) | Keywords, booleans/`nil`, tags, lifetimes, Python classes | `#e12d66` |
+| Electric Cyan (`cyan`) | Types, builtin types, preprocessor, macros, attributes, caret | `#25d0f0` |
+| Neon Lime (`lime`) | Strings, escapes, JSON keys, Python decorators | `#65ff00` |
 | Vivid Orange (`orange`) | Numbers, regular expressions, warnings | `#ff8000` |
 | Blue-Grey (`bluegrey`) | Operators, punctuation, special variables | `#747e9e` |
 | Comment Grey (`grey`) | Comments | `#777777` |

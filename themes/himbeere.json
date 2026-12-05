@@ -74,13 +74,13 @@
         "editor.active_line.background": "#000000ff",
         "editor.highlighted_line.background": "#083840aa",
         "editor.line_number": "#808080ff",
-        "editor.active_line_number": "#ccccccff",
+        "editor.active_line_number": "#808080ff",
         "editor.hover_line_number": "#b0b0b0ff",
         "editor.invisible": "#3f3f3fff",
         "editor.wrap_guide": "#3f3f3f66",
         "editor.active_wrap_guide": "#80808099",
         "editor.indent_guide": "#3f3f3fff",
-        "editor.indent_guide_active": "#808080ff",
+        "editor.indent_guide_active": "#3f3f3fff",
         "editor.document_highlight.bracket_background": "#e12d6666",
         "editor.document_highlight.read_background": "#25d0f022",
         "editor.document_highlight.write_background": "#e12d6633",
@@ -167,7 +167,7 @@
           {
             "cursor": "#25d0f0ff",
             "background": "#25d0f0ff",
-            "selection": "#083840e6"
+            "selection": "#083840ff"
           },
           {
             "cursor": "#e12d66ff",
@@ -257,12 +257,12 @@
             "font_weight": null
           },
           "emphasis": {
-            "color": "#25d0f0ff",
+            "color": "#ccccccff",
             "font_style": "italic",
             "font_weight": null
           },
           "emphasis.strong": {
-            "color": "#e12d66ff",
+            "color": "#ccccccff",
             "font_style": null,
             "font_weight": 700
           },
@@ -312,14 +312,14 @@
             "font_weight": null
           },
           "link_text": {
-            "color": "#25d0f0ff",
+            "color": "#e12d66ff",
             "font_style": null,
-            "font_weight": null
+            "font_weight": 700
           },
           "link_uri": {
-            "color": "#65ff00ff",
+            "color": "#e12d66ff",
             "font_style": null,
-            "font_weight": null
+            "font_weight": 700
           },
           "namespace": {
             "color": "#ccccccff",
@@ -356,6 +356,11 @@
             "font_style": null,
             "font_weight": null
           },
+          "property.json_key": {
+            "color": "#65ff00ff",
+            "font_style": null,
+            "font_weight": null
+          },
           "punctuation": {
             "color": "#747e9eff",
             "font_style": null,
@@ -371,15 +376,20 @@
             "font_style": null,
             "font_weight": null
           },
+          "punctuation.embedded.markup": {
+            "color": "#25d0f0ff",
+            "font_style": null,
+            "font_weight": 700
+          },
           "punctuation.list_marker": {
             "color": "#e12d66ff",
             "font_style": null,
-            "font_weight": null
+            "font_weight": 700
           },
           "punctuation.markup": {
             "color": "#e12d66ff",
             "font_style": null,
-            "font_weight": null
+            "font_weight": 700
           },
           "punctuation.special": {
             "color": "#747e9eff",
@@ -391,10 +401,25 @@
             "font_style": null,
             "font_weight": null
           },
+          "selector.class": {
+            "color": "#25d0f0ff",
+            "font_style": null,
+            "font_weight": null
+          },
+          "selector.id": {
+            "color": "#25d0f0ff",
+            "font_style": null,
+            "font_weight": null
+          },
           "selector.pseudo": {
             "color": "#65ff00ff",
             "font_style": null,
             "font_weight": null
+          },
+          "strikethrough.markup": {
+            "color": "#e12d66ff",
+            "font_style": null,
+            "font_weight": 700
           },
           "string": {
             "color": "#65ff00ff",
@@ -432,9 +457,9 @@
             "font_weight": 700
           },
           "text.literal": {
-            "color": "#65ff00ff",
+            "color": "#25d0f0ff",
             "font_style": null,
-            "font_weight": null
+            "font_weight": 700
           },
           "title": {
             "color": "#e12d66ff",
@@ -450,6 +475,16 @@
             "color": "#25d0f0ff",
             "font_style": null,
             "font_weight": 700
+          },
+          "type.class.definition": {
+            "color": "#e12d66ff",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "type.unit": {
+            "color": "#65ff00ff",
+            "font_style": null,
+            "font_weight": null
           },
           "variable": {
             "color": "#ccccccff",
