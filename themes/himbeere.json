@@ -69,9 +69,9 @@
         "scrollbar.track.border": "#2b2d30ff",
         "editor.foreground": "#ccccccff",
         "editor.background": "#1a1c1eff",
-        "editor.gutter.background": "#212121ff",
+        "editor.gutter.background": "#303030ff",
         "editor.subheader.background": "#212121ff",
-        "editor.active_line.background": "#000000b3",
+        "editor.active_line.background": "#000000ff",
         "editor.highlighted_line.background": "#083840aa",
         "editor.line_number": "#808080ff",
         "editor.active_line_number": "#ccccccff",
@@ -212,7 +212,7 @@
             "font_weight": null
           },
           "boolean": {
-            "color": "#25d0f0ff",
+            "color": "#e12d66ff",
             "font_style": null,
             "font_weight": 700
           },
@@ -223,16 +223,16 @@
           },
           "comment.doc": {
             "color": "#777777ff",
-            "font_style": "italic",
+            "font_style": null,
             "font_weight": null
           },
           "constant": {
-            "color": "#ff8000ff",
+            "color": "#ccccccff",
             "font_style": null,
             "font_weight": null
           },
           "constant.builtin": {
-            "color": "#25d0f0ff",
+            "color": "#e12d66ff",
             "font_style": null,
             "font_weight": 700
           },
@@ -272,7 +272,17 @@
             "font_weight": null
           },
           "function": {
-            "color": "#e12d66ff",
+            "color": "#ccccccff",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.decorator": {
+            "color": "#65ff00ff",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "function.special": {
+            "color": "#25d0f0ff",
             "font_style": null,
             "font_weight": null
           },
@@ -286,10 +296,20 @@
             "font_style": null,
             "font_weight": 700
           },
+          "keyword.preproc": {
+            "color": "#25d0f0ff",
+            "font_style": null,
+            "font_weight": null
+          },
           "label": {
             "color": "#e12d66ff",
             "font_style": null,
             "font_weight": 700
+          },
+          "lifetime": {
+            "color": "#e12d66ff",
+            "font_style": null,
+            "font_weight": null
           },
           "link_text": {
             "color": "#25d0f0ff",
@@ -342,7 +362,7 @@
             "font_weight": null
           },
           "punctuation.bracket": {
-            "color": "#ccccccff",
+            "color": "#747e9eff",
             "font_style": null,
             "font_weight": null
           },
@@ -362,7 +382,7 @@
             "font_weight": null
           },
           "punctuation.special": {
-            "color": "#25d0f0ff",
+            "color": "#747e9eff",
             "font_style": null,
             "font_weight": null
           },
@@ -372,7 +392,7 @@
             "font_weight": null
           },
           "selector.pseudo": {
-            "color": "#25d0f0ff",
+            "color": "#65ff00ff",
             "font_style": null,
             "font_weight": null
           },
@@ -382,7 +402,7 @@
             "font_weight": null
           },
           "string.escape": {
-            "color": "#25d0f0ff",
+            "color": "#65ff00ff",
             "font_style": null,
             "font_weight": null
           },
@@ -392,7 +412,7 @@
             "font_weight": null
           },
           "string.special": {
-            "color": "#25d0f0ff",
+            "color": "#65ff00ff",
             "font_style": null,
             "font_weight": null
           },
@@ -422,12 +442,12 @@
             "font_weight": 700
           },
           "type": {
-            "color": "#e12d66ff",
+            "color": "#25d0f0ff",
             "font_style": null,
-            "font_weight": 700
+            "font_weight": null
           },
           "type.builtin": {
-            "color": "#e12d66ff",
+            "color": "#25d0f0ff",
             "font_style": null,
             "font_weight": 700
           },
@@ -437,17 +457,17 @@
             "font_weight": null
           },
           "variable.parameter": {
-            "color": "#e12d66ff",
+            "color": "#ccccccff",
             "font_style": null,
             "font_weight": null
           },
           "variable.special": {
-            "color": "#747e9eff",
+            "color": "#e12d66ff",
             "font_style": null,
-            "font_weight": null
+            "font_weight": 700
           },
           "variant": {
-            "color": "#25d0f0ff",
+            "color": "#ccccccff",
             "font_style": null,
             "font_weight": null
           }
