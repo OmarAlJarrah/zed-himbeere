@@ -1,0 +1,9 @@
+# Original Geany source file (kept locally for reference, excluded per Zed extension guidelines)
+himbeere.conf
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.zed/

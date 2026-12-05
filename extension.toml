@@ -1,0 +1,7 @@
+id = "himbeere-theme"
+name = "Himbeere Theme"
+version = "0.1.0"
+schema_version = 1
+authors = ["Omar Aljarrah <50204418+OmarAlJarrah@users.noreply.github.com>"]
+description = "A dark theme with raspberry colors, ported from Geany's Himbeere color scheme."
+repository = "https://github.com/OmarAlJarrah/zed-himbeere"
