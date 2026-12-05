@@ -52,12 +52,30 @@ Ported from Geany's classic **Himbeere** color scheme.
 
 ## Install
 
+> **Note:** Submission to the official Zed Extensions Store is currently **awaiting PR merge**. In the meantime, you can install from source using the script below or load it as a dev extension.
+
+### Quick Install (Linux & macOS)
+
+Clones the repository, copies the theme to `~/.config/zed/themes/`, and sets **Himbeere** as your active theme in `~/.config/zed/settings.json` (creating a `settings.json.bak` backup first):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/OmarAlJarrah/zed-himbeere/main/install.sh | bash
+```
+
+Prefer to pick the theme yourself without editing `settings.json`? Pass `--no-activate`:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/OmarAlJarrah/zed-himbeere/main/install.sh | bash -s -- --no-activate
+```
+
+### Manual / Dev Extension
+
 1. Clone this repository:
    ```bash
    git clone https://github.com/OmarAlJarrah/zed-himbeere.git
    ```
-2. In **Zed**, open **Extensions** (`Ctrl+Shift+X` / `Cmd+Shift+X`) and click **Install Dev Extension**.
-3. Select the cloned `zed-himbeere` folder, then choose **Himbeere** from the Theme Selector (`Ctrl+K Ctrl+T` / `Cmd+K Cmd+T`).
+2. Run `./install.sh`, **or** in **Zed** open **Extensions** (`Ctrl+Shift+X` / `Cmd+Shift+X`), click **Install Dev Extension**, and select the cloned `zed-himbeere` folder.
+3. Choose **Himbeere** from the Theme Selector (`Ctrl+K Ctrl+T` / `Cmd+K Cmd+T`).
 
 ---
 
