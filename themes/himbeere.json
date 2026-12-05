@@ -472,7 +472,7 @@
             "font_weight": null
           },
           "type.builtin": {
-            "color": "#25d0f0ff",
+            "color": "#e12d66ff",
             "font_style": null,
             "font_weight": 700
           },
@@ -490,6 +490,11 @@
             "color": "#ccccccff",
             "font_style": null,
             "font_weight": null
+          },
+          "variable.builtin": {
+            "color": "#e12d66ff",
+            "font_style": null,
+            "font_weight": 700
           },
           "variable.parameter": {
             "color": "#ccccccff",
